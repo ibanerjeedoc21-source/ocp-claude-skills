@@ -1,0 +1,10 @@
+{
+  "name": "openshift-ocp",
+  "version": "0.2.0",
+  "description": "Read-only OpenShift (OCP) cluster health checks through a FastMCP server: login status, nodes, pods, cluster operators and cluster version.",
+  "author": { "name": "Indranil Banerjee" },
+  "homepage": "https://github.com/ibanerjeedoc21-source/ocp-claude-skills",
+  "repository": "https://github.com/ibanerjeedoc21-source/ocp-claude-skills",
+  "license": "Apache-2.0",
+  "keywords": ["openshift", "ocp", "kubernetes", "mcp", "fastmcp", "devops"]
+}

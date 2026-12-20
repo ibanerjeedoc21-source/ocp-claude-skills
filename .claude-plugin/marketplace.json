@@ -1,0 +1,11 @@
+{
+  "name": "ocp-claude-skills",
+  "owner": { "name": "Indranil Banerjee" },
+  "plugins": [
+    {
+      "name": "openshift-ocp",
+      "source": "./",
+      "description": "Read-only OpenShift (OCP) cluster health checks via a FastMCP server."
+    }
+  ]
+}

@@ -1,9 +1,8 @@
 {
   "mcpServers": {
     "ocp-mcp": {
-      "command": "python3.12",
-      "args": ["/ocp-claude-skills/ocp_mcp_server.py"]
+      "command": "python3",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/ocp_mcp_server.py"]
     }
   }
 }
-
